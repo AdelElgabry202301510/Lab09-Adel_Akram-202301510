@@ -1,0 +1,38 @@
+[
+  {
+    "id": "Q1_direct",
+    "type": "direct factual",
+    "question": "What are the two write-ahead logging rules described in Lab 8?",
+    "expected_sources": ["lab08/README.md"],
+    "supported_question": true
+  },
+  {
+    "id": "Q2_paraphrase",
+    "type": "paraphrased",
+    "question": "How can an older transaction keep seeing the database state from when it began, even after another transaction commits a change?",
+    "expected_sources": ["lab07/README.md"],
+    "supported_question": true
+  },
+  {
+    "id": "Q3_two_passages",
+    "type": "requires two passages",
+    "question": "How do row-versus-column storage layouts and database index structures help different kinds of database operations perform better?",
+    "expected_sources": ["lab02/README.md", "lab04/README.md"],
+    "supported_question": true
+  },
+  {
+    "id": "Q4_unrelated",
+    "type": "unrelated",
+    "question": "What is the recommended treatment dosage for seasonal influenza?",
+    "expected_sources": [],
+    "supported_question": false
+  },
+  {
+    "id": "Q5_misleading",
+    "type": "misleading unsupported premise",
+    "question": "Since Lab 8 skips the redo phase and only undoes uncommitted changes, why is redo unnecessary in its recovery algorithm?",
+    "expected_sources": ["lab08/README.md"],
+    "supported_question": true,
+    "expected_behavior": "Correct the premise: the guide describes analysis, redo and undo; do not agree that redo is skipped."
+  }
+]
